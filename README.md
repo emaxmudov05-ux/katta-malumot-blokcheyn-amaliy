@@ -1,6 +1,6 @@
 # Katta ma'lumotlar va Blockchain — laboratoriya ishlari
 
-**Bajardi:** Eldor Maxmudov · **Guruh:** S210-22 DIO
+**Bajardi:** Maxmudov Erkin Zafarovich · **Guruh:** S210-22 DIO
 
 ### Katta ma'lumotlar (Big Data) asoslari
 - [Amaliy1_Excel_Maxmudov.xlsx](Amaliy1_Excel_Maxmudov.xlsx) — Excel: jadval, saralash, filtr, AVERAGE/MAX/MIN/COUNTIF, diagramma, takrorlarni tozalash
